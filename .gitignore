@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+.jupyter/
+.local/
+.ipython/
+.DS_Store
+__pycache__/
+*.pyc
